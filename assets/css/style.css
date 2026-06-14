@@ -1,0 +1,52 @@
+body{
+    background-color: #f1f5f9;
+}
+
+.spinner{
+    position: fixed;
+    inset: 0;
+    background: rgba(255,255,255,.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.card,
+.todo-card{
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,.12);
+}
+
+.todo-card .card-header{
+    background-color: #1e293b;
+    color: #fff;
+}
+
+.todo-card .card-body{
+    background-color: #fff;
+}
+
+.todo-card .card-footer{
+    background-color: #f8fafc;
+}
+
+.card-header h3{
+    margin: 0;
+    font-size: 18px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.completed{
+    color: green;
+    font-weight: bold;
+}
+
+.pending{
+    color: red;
+    font-weight: bold;
+}
